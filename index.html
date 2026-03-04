@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PRO STOPWATCH</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <button class="theme-toggle" id="themeToggle">Switch Theme</button>
+  <h1>PRO STOPWATCH</h1>
+  <div class="stopwatch">
+    <div class="time-display" id="display">
+      <span>00:00:00</span><span>.00</span>
+    </div>
+    <div class="buttons">
+      <button class="start-btn" id="startBtn">Start</button>
+      <button class="lap-btn" id="lapBtn">Lap</button>
+      <button class="reset-btn" id="resetBtn">Reset</button>
+    </div>
+    <div class="lap-history">
+      <h2>Lap History</h2>
+      <ul id="laps"></ul>
+    </div>
+  </div>
+
+  <audio id="beep" src="https://www.soundjay.com/button/beep-07.wav" preload="auto"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
